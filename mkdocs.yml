@@ -19,16 +19,16 @@ markdown_extensions:
       toc_depth: 3
 nav:
   - Home: index.md
-  - "Prospective Community Organizers": prospective-organizers/index.md
-  - "Current Community Organizers": "current-organizers/index.md"
-  - "Reviving a Dormant Community": "reviving-dormant/index.md"
+  - "Prospective community organizers": prospective-organizers/index.md
+  - "Current community organizers": "current-organizers/index.md"
+  - "Reviving a dormant community": "reviving-dormant/index.md"
   - "Event MVP": "event-mvp/index.md"
-  - "Conference Organizing": "conference-organizing/index.md"
-  - "When Things Go Wrong": "when-things-go-wrong/index.md"
-  - "Governance, Trademarks, and Policies": "governance/index.md"
-  - "Building and Growing a Community": "growing-a-community/index.md"
-  - "Handing Over a Community": "handing-over-a-community/index.md"
-  - "Dealing with Burnout": "burnout/index.md"
+  - "Conference organizing": "conference-organizing/index.md"
+  - "When things go wrong": "when-things-go-wrong/index.md"
+  - "Governance, trademarks, and policies": "governance/index.md"
+  - "Building and growing a community": "growing-a-community/index.md"
+  - "Handing over a community": "handing-over-a-community/index.md"
+  - "Dealing with burnout": "burnout/index.md"
   - "Resources": "resources/index.md"
   - "FAQ": "faq/index.md"
 plugins:
