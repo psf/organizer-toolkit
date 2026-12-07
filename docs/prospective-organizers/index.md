@@ -1,4 +1,4 @@
-# Prospective Community Organizers
+# Prospective community organizers
 
 ## Introduction
 
@@ -8,7 +8,7 @@ We're excited to have people like you join our growing community and want to hel
 
 To help you get started, we've created this open source kit for starting your own Python software community in your region.
 
-## Guidelines for Starting Your Community
+## Guidelines for starting your community
 
 When you start your own Python Software Community, you'll be helping to build and grow a local Python community, through meetups, or sharing info through mailing lists, social media, etc.
 
@@ -16,9 +16,9 @@ A Python software community is not meant for a one-time event or workshop. We en
 
 Ideally, the organizers in your group should be anyone who is enthusiastic about bringing people together to learn, share knowledge and contribute to the spreading of the use of the Python programming language. We also suggest at least two co-organizers in your group to help share the workload and prevent burnout from any single organizer.
 
-When starting a chapter, we recommend that you check if a community already exists. Check [Local User Groups Worldwide](https://wiki.python.org/moin/LocalUserGroups) to find if there is already a group in your area. If there is no Python user group in your area, this is probably your cue to start one. If it already exists and is dormant, check the [Reviving a Dormant Community](../reviving-dormant/index.md) section in this kit to learn about how you can help revive the group.
+When starting a chapter, we recommend that you check if a community already exists. Check [Local User Groups Worldwide](https://wiki.python.org/moin/LocalUserGroups) to find if there is already a group in your area. If there is no Python user group in your area, this is probably your cue to start one. If it already exists and is dormant, check the [Reviving a dormant community](../reviving-dormant/index.md) section in this kit to learn about how you can help revive the group.
 
-## Process Overview
+## Process overview
 ### Checklist
 These are the initial steps to prepare before the first meeting:
 
@@ -28,7 +28,7 @@ These are the initial steps to prepare before the first meeting:
 - Find one or more people to become part of the organizers team. Getting a second person to sign up as a core organiser helps prevent your own burn-out, and reduces the 'bus number', for when you are indisposed. (on holiday, hospitalised, etc)
 - Define the means to promote the group (See Getting the word out below)
 
-### Getting the Word Out
+### Getting the word out
 - Have a website (preferably with your community's domain name), so you can include the URL when promoting the group.
 - Apply to be on the [Python Software Foundation Meetup Pro Network](https://www.meetup.com/pro/python-software-foundation-meetups/). This is a good way for people to find your community.
 - Find other ways of communicating meetings or upcoming events (note: you are encouraged to use any of the below sites that works for your community): LinkedIn, Mastodon, Blusesky, X, Instagram, Facebook, RSS, Mailing Lists.
