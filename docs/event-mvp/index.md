@@ -34,6 +34,7 @@ Organizing an event isn't necessarily complicated, but it can take time—so hav
     - Talks, workshops, activities
     - Meetup event link
 - Post on social media (include both the flyer and event details).
+    - If your community website has a page for each event, share that link. It keeps the event details, speakers, and venue in one place. See [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps).
 - Share the event in other IT groups or communities.
 - Send reminders of the event in your group every few days — especially the day before and the day of the event.
 

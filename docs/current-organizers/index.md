@@ -57,6 +57,7 @@ Take photos or notes. Document the event for later recap and promotion (with att
 - Follow up with speakers. Thank them specifically and ask whether they have recommendations for upcoming events.
 
 - Update your community calendar. Post event details and announcements to your website, social media, and Python event calendars.
+    - If your website publishes a calendar feed, members can subscribe to it once and see new events in their own calendar app. See [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps).
 
 
 ## Websites
@@ -67,6 +68,7 @@ A website serves as your community's home base. It's where people can learn abou
 ### Getting started with a website
 
 - Choose a platform. You can start with community platforms like GitHub Pages or Notion, free and simple for smaller communities.
+    - GitHub Pages hosts static sites. You can build one with a static site generator such as Hugo or Astro, and a ready-made theme saves you from starting with a blank page.
 
 - Register a domain. A custom domain (e.g., pythonghana.org) looks more professional than a subdomain and is easier to remember. Domain registrars like Namecheap, GoDaddy, or Google Domains offer some affordable options.
 
@@ -106,6 +108,10 @@ A website serves as your community's home base. It's where people can learn abou
 - Add a Newsletter signup. Capture email addresses so you can send updates directly to interested attendees.
 
 - Job board or sponsorship page. If your community is large enough, you can facilitate job postings or sponsorships.
+
+!!! tip "A theme that covers most of this"
+
+    The Popular theme takes care of most of the recommendations above for you. See [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps).
 
 
 ## Email
