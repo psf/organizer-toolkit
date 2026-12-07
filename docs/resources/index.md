@@ -6,15 +6,15 @@ The PSF supports Python related programs through its [Grants Program](https://ww
 
 You can consider reaching out to local organizations for funding, in terms of space, food, internet etc.
 
-## PSF Fiscal Sponsorship
+## PSF fiscal sponsorship
 
 In addition to grants, meetups and conferences may receive ongoing logistical support from the PSF through the Fiscal Sponsoree program. This includes back-office support such as accounting, event insurance, and non-profit status. Find out more at <https://www.python.org/psf/fiscal-sponsorees/>
 
-## Educational Resources
+## Educational resources
 
 <https://docs.google.com/spreadsheets/d/1OfJ64Daw0B690k_hJdmkHHZ4DzPHyG-f0NG3cDFgKDo/edit?gid=0#gid=0>
 
-## PSF Membership
+## PSF membership
 
 By [becoming a member](https://www.python.org/psf/membership/), you tell us and the world that you are a part of the PSF and support our work, and as one of the classes of voting members, you add your voice to the future direction of the Foundation.
 
