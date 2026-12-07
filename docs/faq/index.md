@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+# Frequently asked questions
 
 ???+ question "Are there options for virtual participation?"
 

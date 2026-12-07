@@ -1,9 +1,9 @@
-# Dealing with Burnout
+# Dealing with burnout
 
 Organizing a Python Software Community is hard work, and often under-appreciated. Here are some ways to recognize the signs of burnout, and ways to prevent, deal with, or otherwise alleviate it.
 
 
-## **Causes of Burnout**
+## Causes of burnout
 
 - Your group may be growing faster than anticipated.
 
@@ -12,7 +12,7 @@ Organizing a Python Software Community is hard work, and often under-appreciated
 - It’s exhausting to be “on” for so long – from the preparation leading up to an event, to organizing and interacting with all the people who come to the event, to following up with folks afterward.
 
 
-## **Signs of burnout**
+## Signs of burnout
 
 - You begin dropping the ball here and there because you’ve overcommitted to things.
 
@@ -25,7 +25,7 @@ Organizing a Python Software Community is hard work, and often under-appreciated
 
 ## Ways to prevent burnout
 
-### Build a Team
+### Build a team
 
 Don't try to do everything alone. Delegate tasks and responsibility to other community members.
 
@@ -38,7 +38,7 @@ Don't try to do everything alone. Delegate tasks and responsibility to other com
 - Rotate responsibilities across your team so there is a proper balance of the workload to prevent any single person from being indispensable.
 
 
-### Systematize and Streamline
+### Systematize and streamline
 
 Reduce repetitive work by creating processes and templates.
 
@@ -53,7 +53,7 @@ Reduce repetitive work by creating processes and templates.
 - Automate where possible (scheduled social media posts, email reminders, registration systems).
 
 
-### Running your Group
+### Running your group
 
 - Find co-organizers to help shoulder the burden. We all have different skills, strengths, and weaknesses.
 
@@ -89,7 +89,7 @@ It’s completely okay to stop your involvement for a time. Everyone would prefe
 - Recognize that burnout doesn't mean you're weak or failing; it means you've been giving without adequate replenishment.
 
 
-#### Redistribute Responsibilities
+#### Redistribute responsibilities
 
 - Identify tasks you're doing that could be handled by others and explicitly ask people for help.
 
@@ -98,7 +98,7 @@ It’s completely okay to stop your involvement for a time. Everyone would prefe
 - Use this as an opportunity to empower your team rather than just assigning tasks.
 
 
-#### Practice Self-Care
+#### Practice self-care
 
 - Get adequate sleep, exercise, and nutrition—these affect your resilience.
 
@@ -149,7 +149,7 @@ We all get sick, overwhelmed, forgetful, and make mistakes at times. Try to reme
 Murphy’s Law (Source: Wikipedia. an adage or epigram that is typically stated as: Anything that can go wrong will go wrong.) pops up in the most unexpected times and places. Accept Murphy works in mysterious, unpredictable ways. A sense of humor, humility, and resourcefulness are crucial to effective community organizing.
 
 
-## **Further reading**
+## Further reading
 
 - [context is church volunteering but similar principles](http://www.behindthemixer.com/how-deal-burnout-steps-i-take/)
 

@@ -38,7 +38,7 @@ Before getting started, you'll need to install the following tools:
   cargo install lychee
   ```
 
-## Quick Start
+## Quick start
 
 1. Clone the repository:
    ```bash
@@ -62,7 +62,7 @@ Before getting started, you'll need to install the following tools:
 
 4. Open your browser to [http://127.0.0.1:8000](http://127.0.0.1:8000)
 
-## Available Commands
+## Available commands
 
 Run `just` to see all available commands, or use the equivalent `uv` commands directly:
 
@@ -79,7 +79,7 @@ Run `just` to see all available commands, or use the equivalent `uv` commands di
 | `just clean` | — | Clean generated files and cache |
 | `just help` | — | Show detailed help message |
 
-## Common Workflows
+## Common workflows
 
 **Development:**
 ```bash

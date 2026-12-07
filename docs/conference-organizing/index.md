@@ -1,4 +1,4 @@
-# Conference Organizing
+# Conference organizing
 
 There are quite a number of Python conferences happening all year around and in many parts of the world. Many of them are taking place yearly or even more frequent:
 
@@ -15,4 +15,4 @@ Several of these conferences record the talk sessions on video. [pyvideo.org](ht
 If you are organizing a Python conference or thinking of organizing one, please subscribe to the [Python conferences mailing list](https://mail.python.org/mailman/listinfo/conferences).
 
 
-## Want to Organize a PyCon?
+## Want to organize a PyCon?

@@ -1,6 +1,6 @@
-# Governance, Trademarks, and Policies
+# Governance, trademarks, and policies
 
-## Understanding the Python Software Foundation's Mission and Governance
+## Understanding the Python Software Foundation's mission and governance
 
 The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a [diverse](https://www.python.org/psf/diversity/) and international community of Python programmers.
 
@@ -21,11 +21,11 @@ The PSF:
 
 "Open source" is defined as: freely available technology licensed under terms compatible with Version 1.9 (or later) of the Open Source Definition, as established by the Open Source Initiative (see <http://www.opensource.org/>).
 
-## Creating & Enforcing a Code of Conduct
+## Creating & enforcing a code of conduct
 
 The Python community thrives on diversity, mutual respect, and the shared goal of growing as a welcoming space. To uphold these values, any individual or group organizing Python events or meetups should have in place a Code of Conduct. While the Python Software Foundation has their own [Code of Conduct](https://policies.python.org/python.org/code-of-conduct/), it is the responsibility of each independent event, group, or online community to create and enforce their own policy. Think of the Code of Conduct as documentation: taking implicit expectations about behavior and making them explicit.
 
-### Choosing a Code of Conduct
+### Choosing a code of conduct
 
 #### Adopting the PSF Code of Conduct
 
@@ -33,7 +33,7 @@ A common practice for many global event and community organizers is to adopt the
 
 *Recommendation: For the PSF Code of Conduct to work efficiently, it is recommended that an independent Code of Conduct team be established to uphold effective communication with any issues amongst the community as well as providing non-biased support separate to the organizers.*
 
-#### Creating Your Own Code of Conduct
+#### Creating your own code of conduct
 
 Creating your own code of conduct is one of the best ways to ensure that your event or community reflects your local culture and customs, while still upholding the global Python community values. A well-crafted Code of Conduct sets expectations for behavior, helps prevent harassment or exclusion, and provides a transparent process for reporting and addressing issues.
 
@@ -48,13 +48,13 @@ While there is no universal code that fits every situation, you can start with p
 
 You are encouraged to tailor this template to reflect your group's size, context, and specific priorities.
 
-### Common Reporting Mechanisms
+### Common reporting mechanisms
 
-### Tips & Best Practices
+### Tips & best practices
 
 1. Ensure that you keep your Code of Conduct visible. Posting your code of conduct publicly, and reminding participants of it throughout your event or group's activities, creates a safer and more welcoming environment for everyone.
 
-## Responding to CoC Violations
+## Responding to CoC violations
 
 If a participant engages in behavior that violates this code of conduct, the [PSF Code of Conduct Working Group](https://wiki.python.org/psf/ConductWG/Charter) may take any action they deem appropriate, including warning the offender or expulsion from the community and community events with no refund of event tickets. The full list of consequences for inappropriate behavior is listed in the [Enforcement Procedures](https://policies.python.org/python.org/code-of-conduct/Enforcement-Procedures/).
 

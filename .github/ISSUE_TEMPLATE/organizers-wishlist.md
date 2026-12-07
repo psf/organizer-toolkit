@@ -1,5 +1,5 @@
 ---
-name: Organizers Wishlist
+name: Organizers wishlist
 about: Share ideas or requests you'd love to see in the organizers kit.
 title: "[WISHLIST]"
 labels: wishlist
@@ -7,7 +7,7 @@ assignees: mesrenyamedogbe
 
 ---
 
-## 💡 Community Wishlist
+## 💡 Community wishlist
 
 Thank you for sharing your ideas! This wishlist helps shape the future of our community.
 

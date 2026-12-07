@@ -1,1 +1,1 @@
-# Handing Over a Community
+# Handing over a community
