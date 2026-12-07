@@ -14,5 +14,6 @@ Several of these conferences record the talk sessions on video. [pyvideo.org](ht
 
 If you are organizing a Python conference or thinking of organizing one, please subscribe to the [Python conferences mailing list](https://mail.python.org/mailman/listinfo/conferences).
 
+For open source tools that help you run a conference, see [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps).
 
 ## Want to organize a PyCon?
