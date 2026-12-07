@@ -1,12 +1,12 @@
-# Current Community Organizers
+# Current community organizers
 
 ## General
 
 Ensure that your community is added to the Python Software Community User Groups [Local User Groups Worldwide](https://wiki.python.org/moin/LocalUserGroups). If you would like to announce a Python related event, please see [Submitting an event to the Python events calendars](https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event).
 
-## Event Hosting
+## Event hosting
 
-### Finding a Venue
+### Finding a venue
 
 - Start with free or low-cost options. Universities, libraries, co-working spaces, coffee shops, and tech companies often have meeting rooms available at no charge or for a small fee.
 
@@ -19,7 +19,7 @@ Ensure that your community is added to the Python Software Community User Groups
 - Plan for growth. Choose a venue slightly larger than your current attendance to accommodate growth, but not so large that a smaller turnout feels disappointing.
 
 
-### Planning Your Event
+### Planning your event
 
 - Have a clear purpose. Define what you want the event to accomplish. Is it a social mixer, a technical session, a lightning talk session, or something else? Communicate this clearly to attendees.
 
@@ -32,7 +32,7 @@ Ensure that your community is added to the Python Software Community User Groups
 - Consider the duration. Most meetups work well at 1.5-2 hours. Workshops or conferences may be longer, but always include breaks.
 
 
-### During the Event 
+### During the event
 
 - Arrive early to set up. Plan to arrive way before the attendees. Arrive at least 30 minutes before the event starts to test tech, arrange seating, and greet early arrivals. The time largely depends on the event size. The bigger the event, the earlier you should arrive at the venue. 
 
@@ -46,7 +46,7 @@ Ensure that your community is added to the Python Software Community User Groups
 Take photos or notes. Document the event for later recap and promotion (with attendees' permission).
 
 
-### Post Event 
+### Post event
 
 - Send a thank-you message to attendees, speakers, and venue hosts. Share highlights or photos from the event.
 
@@ -64,7 +64,7 @@ Take photos or notes. Document the event for later recap and promotion (with att
 A website serves as your community's home base. It's where people can learn about the community and its mission, find information about upcoming events, get contact information for organizers, review your Code of Conduct 
 
 
-### Getting Started with a Website 
+### Getting started with a website
 
 - Choose a platform. You can start with community platforms like GitHub Pages or Notion, free and simple for smaller communities.
 
@@ -73,7 +73,7 @@ A website serves as your community's home base. It's where people can learn abou
 - Keep it simple. You don't need a fancy website. A clean, easy-to-navigate site is better than a complicated one. Focus on providing useful information.
 
 
-### Essential Pages
+### Essential pages
 
 - Home/About page explains who you are, your mission, and what attendees can expect. 
 
@@ -90,7 +90,7 @@ A website serves as your community's home base. It's where people can learn abou
     - Swag sales or distribution (stickers, t-shirts, etc.), include information about how to order or get it at events.
 
 
-### Keeping Website Updated
+### Keeping website updated
 
 - Update regularly. An outdated website (especially past event dates) makes your community look inactive. Schedule time to update content. Automate where possible.
 
@@ -114,13 +114,13 @@ We recommend that all Python software communities have their own general email a
 
 It is also good practice to keep personal and community communications separate. You can easily do this if you use the Chrome browser and set up [two separate profiles](https://support.google.com/chrome/answer/2364824?hl=en)– one for personal and one for your community.
 
-## Account & Password Management
+## Account & password management
 
 Please sign up for all accounts related to your Python software community with your designated email address. This is so that handover to a future organizer is a lot smoother, and account recovery is easier. We highly suggest you use a unique password for each account you use. An example is [LastPass](https://lastpass.com/), a password manager (so you don't have to remember every unique password) that allows you to create unique and difficult-to-guess passwords, as well as save them for you.
 
 [LastPass](https://lastpass.com/) also allows you to [share](https://helpdesk.lastpass.com/sharing/) passwords with folks; so you can set up your local Python community Facebook account, then store that password in [LastPass](https://lastpass.com/), and allow your co-organizers to log in with that stored password by sharing it.
 
-## Social Media
+## Social media
 
 You are free and encouraged to use any social media that you'd like (be sure to register the account with your community email address).
 
