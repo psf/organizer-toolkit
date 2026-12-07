@@ -3,7 +3,7 @@
 Organizing a Python Software Community is hard work, and often under-appreciated. Here are some ways to recognize the signs of burnout, and ways to prevent, deal with, or otherwise alleviate it.
 
 
-## **Causes of burnout**
+## Causes of burnout
 
 - Your group may be growing faster than anticipated.
 
@@ -12,7 +12,7 @@ Organizing a Python Software Community is hard work, and often under-appreciated
 - It’s exhausting to be “on” for so long – from the preparation leading up to an event, to organizing and interacting with all the people who come to the event, to following up with folks afterward.
 
 
-## **Signs of burnout**
+## Signs of burnout
 
 - You begin dropping the ball here and there because you’ve overcommitted to things.
 
@@ -149,7 +149,7 @@ We all get sick, overwhelmed, forgetful, and make mistakes at times. Try to reme
 Murphy’s Law (Source: Wikipedia. an adage or epigram that is typically stated as: Anything that can go wrong will go wrong.) pops up in the most unexpected times and places. Accept Murphy works in mysterious, unpredictable ways. A sense of humor, humility, and resourcefulness are crucial to effective community organizing.
 
 
-## **Further reading**
+## Further reading
 
 - [context is church volunteering but similar principles](http://www.behindthemixer.com/how-deal-burnout-steps-i-take/)
 
