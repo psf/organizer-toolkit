@@ -12,6 +12,8 @@ Ensure that your community is added to the Python Software Community User Groups
 
 - Ensure accessibility. Choose venues that are wheelchair accessible, have accessible restrooms, and are near public transportation, where possible. Ask attendees about accessibility needs when they register to ensure work towards meeting the majority of them.
 
+- Consider sensory comfort. Take attendees' sensory well-being into account, especially for neurodivergent people, by paying attention to lighting conditions, noise levels, smells, etc. A quiet room or corner can be an effective, low-cost tool for helping neurodivergent people self-regulate.
+
 - Consider the atmosphere. Different venues work for different event types. Meetups might work in a coffee shop or open spaces, while workshops or talks benefit from a more formal setting with AV equipment.
 
 - Test the space. Visit the venue beforehand to check the WiFi strength, seating capacity, lighting, acoustics, and the availability of necessary technical equipment (projector, screen, microphone, etc.).
@@ -27,7 +29,9 @@ Ensure that your community is added to the Python Software Community User Groups
 
 - Plan ahead. Send out event announcements at least 2-3 weeks in advance (depending on the event type) so people can adjust their schedules.
 
-- Provide clear logistics. Include date, time, location, parking information, entry instructions, and what attendees should bring (if anything). Update attendees if anything changes.
+- Provide clear logistics. Include date, time, location, parking information, entry instructions, and what attendees should bring (if anything). Tell people about sensory conditions in advance (lighting, noise, crowding). Update attendees if anything changes.
+
+- Balance conflicting needs. Different people may have different sensory needs, and they can be in conflict, such as some attendees needing low light levels for sensory comfort, while others need bright lights for lip-reading. Provide different, adapted spaces to cover most needs where possible.
 
 - Consider the duration. Most meetups work well at 1.5-2 hours. Workshops or conferences may be longer, but always include breaks.
 
