@@ -35,6 +35,7 @@ Organizing an event isn't necessarily complicated, but it can take time—so hav
     - Meetup event link
 - Post on social media (include both the flyer and event details).
     - If your community website has a page for each event, share that link. It keeps the event details, speakers, and venue in one place. See [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps).
+    - Publish what attendees should expect from the event (schedule, lighting, noise, crowding). See [Planning your event](../current-organizers/index.md#planning-your-event).
 - Share the event in other IT groups or communities.
 - Send reminders of the event in your group every few days — especially the day before and the day of the event.
 
@@ -63,4 +64,5 @@ For different types of events, the checklist will probably be different. A good 
 - **Invite attendees to give a talk** at the next event or to help organize it.
 - **Ask for feedback** on what you could improve for the next event.
 - **Start and end with community.** Give time before/after the event for people to talk. Community often grows in the gaps between the scheduled activities.
+- **Offer other ways to follow the event.** Captioning and remote options, where possible, allow neurodivergent people and people with disabilities who might otherwise be unable to attend to take part in the event. Simple solutions like automatic captions built into slide and video-call software, or sharing slides or recordings afterward, can go a long way towards making the event more accessible.
 - **Document everything.** Create shared folders or documents for checklists, templates, budgets, flyers, etc. It'll save you and others tons of time when organizing future events.
