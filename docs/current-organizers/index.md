@@ -68,7 +68,7 @@ A website serves as your community's home base. It's where people can learn abou
 ### Getting started with a website
 
 - Choose a platform. You can start with community platforms like GitHub Pages or Notion, free and simple for smaller communities.
-    - GitHub Pages hosts static sites. You can build one with a static site generator such as Hugo or Astro, and a ready-made theme saves you from starting with a blank page.
+    - GitHub Pages hosts static sites. You can build one with a static site generator such as Hugo, Astro, or Pelican, and a ready-made theme saves you from starting with a blank page.
 
 - Register a domain. A custom domain (e.g., pythonghana.org) looks more professional than a subdomain and is easier to remember. Domain registrars like Namecheap, GoDaddy, or Google Domains offer some affordable options.
 
@@ -109,9 +109,9 @@ A website serves as your community's home base. It's where people can learn abou
 
 - Job board or sponsorship page. If your community is large enough, you can facilitate job postings or sponsorships.
 
-!!! tip "A theme that covers most of this"
+!!! tip "A theme that covers the essentials"
 
-    The Popular theme takes care of most of the recommendations above for you. See [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps).
+    A ready-made website theme can cover the essentials above. See [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps).
 
 
 ## Email

@@ -28,7 +28,7 @@ Tools that community organizers have built or found useful. Do you know one that
 
 [Popular](https://popular.mariatta.ca/) is a free, open source website theme made for community groups such as meetups and user groups. It builds a static site with the static site generators [Hugo](https://github.com/Mariatta/hugo-theme-popular) or [Astro](https://github.com/Mariatta/astro-theme-popular), and you can host the site for free on GitHub Pages.
 
-It takes care of most of the [website recommendations](../current-organizers/index.md#websites) in this toolkit:
+It covers the essentials from the [website recommendations](../current-organizers/index.md#websites) in this toolkit:
 
 - **Essential pages.** The starter site comes with a home page, an about page with FAQs, events (upcoming and past), a Code of Conduct, and venue pages.
 - **Event pages.** You fill in a few fields for each event (date, time, venue, speakers, registration link), and the theme creates a page for it that you can share. The registration button links to the tool you already use, such as Meetup or Luma.
