@@ -1,8 +1,8 @@
-# Building and Growing a Community
+# Building and growing a community
 
 - Promoting Community and Events
 
-## Strategies for Community Engagement and Member Retention
+## Strategies for community engagement and member retention
 
 - Onboarding New Contributors and Members
 - Encouraging Diversity, Equity and Inclusion
