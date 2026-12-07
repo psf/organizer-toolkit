@@ -1,4 +1,4 @@
-# PSF Organizers Kit Contributing Guide
+# PSF Organizers Kit contributing guide
 
 ## Contributing to the PSF Organizers Kit
 Thank you for your interest in contributing to the PSF Conference and Community Organizers Kit!
@@ -6,7 +6,7 @@ This Kit is a community-driven resource designed to help people start, organize,
 
 We believe that knowledge and experiences from community organizers around the world make this resource more useful. You do not need to be a Python developer to contribute!
 
-## Ways to Contribute
+## Ways to contribute
 There are many ways to help improve the PSF Organizers Kit. You can contribute by:
 - Improving documentation: Fix typos, clarify instructions, improve existing content, or make information easier to understand.
 - Sharing organizing experiences: Contribute practical lessons, recommendations, and approaches from organizing Python communities, conferences, meetups, and events.
@@ -18,7 +18,7 @@ There are many ways to help improve the PSF Organizers Kit. You can contribute b
 
 Not sure where to start? Browse the existing issues or open an issue to share an idea.
 
-## Before You Start
+## Before you start
 Before making a contribution:
 - Check the existing documentation to see whether the topic is already covered.
 - Search the issue tracker to see whether someone has already suggested the same improvement.
@@ -28,5 +28,5 @@ Before making a contribution:
 
 We encourage discussion and collaboration so that contributions remain consistent with the goals of the toolkit.
 
-## AI Contributions
+## AI contributions
 You can use AI to help work with wording and ideas, but please do not use AI to generate large blocks of content. Communities are made up of the people within them, and we want this guide to reflect the many unique people who worked together to build this resource. 
