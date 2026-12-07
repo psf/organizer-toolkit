@@ -19,7 +19,7 @@ Some examples of events are:
 
 Organizing an event isn't necessarily complicated, but it can take time—so having a checklist is helpful, especially to divide tasks.
 
-## Example Checklist for an In-Person Meetup with Talks
+## Example checklist for an in-person meetup with talks
 
 - Set the date and time (Find the day of the week that works best for your community).
 - Find a venue — local tech companies or universities can sometimes host the event.
@@ -53,7 +53,7 @@ https://bit.ly/.......
 
 For different types of events, the checklist will probably be different. A good idea is to **review the checklist after your event**, and if there were any lessons learned or things to improve for next time, update it accordingly.
 
-## Additional Tips for Organizing Events
+## Additional tips for organizing events
 
 - **Start simple** and keep costs—both time and money—low. For example, coffee and food can enhance the experience, but they're not essential. Don't include them in your events unless the costs are easily covered, such as through a sponsor.
 - **Celebrate small wins.** Thank volunteers and speakers, and highlight what went well. It encourages more people to get involved next time.
