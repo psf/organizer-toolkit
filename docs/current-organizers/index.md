@@ -42,11 +42,11 @@ Ensure that your community is added to the Python Software Community User Groups
 
 - Create a welcoming environment. Greet people as they arrive. Have ushers to ensure attendees find the venue with ease, seating and refreshments. For smaller events, introduce newcomers to regulars.
 
-- Support neurodivergent attendees. Communication-preference badges (for example, colored stickers showing whether someone is open to conversation) help make interactions more comfortable for attendees. Tell people where the quiet space is and keep it quiet.
+- Support neurodivergent attendees. Communication-preference badges (for example, colored stickers showing whether someone is open to conversation) help make interactions more comfortable. If you have a quiet space, tell people where it is and keep it quiet.
 
 - Manage the tech. Test microphones, projectors, and the internet before you need them. Have a backup plan if technical equipment fails (printed slides, speaking without visuals, etc.).
 
-- Keep things on schedule. Start on time (even if not everyone is there) to respect attendees' time. Use a timer for talks and stick to it. Announce any changes.
+- Keep things on schedule. Start on time (even if not everyone is there) to respect attendees' time. Use a timer for talks and stick to it. Announce any changes to the schedule.
 
 - Foster interaction. Leave time for questions, discussion, and networking. 
 Take photos or notes. Document the event for later recap and promotion (with attendees' permission).
