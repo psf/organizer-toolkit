@@ -43,3 +43,20 @@ Examples of Python communities that use Popular as their website theme:
 
 - [PyLadies Vancouver](https://vancouver.pyladies.com) (Hugo)
 - [PyCon US Maintainer Summit](https://pycon-maintainer-summit.github.io) (Astro)
+
+### Conference Portal (conference app)
+
+[Conference Portal](https://github.com/PioneersHub/conference-portal) is a free, open source, self-hosted Django app for the attendee and volunteer side of a conference. Any conference can adapt it, and one setup can serve many events, each with its own branding.
+
+- **Talks and schedule.** You add talks by hand or import them from [Pretalx](https://pretalx.com/).
+- **Live streams and recordings.** Each talk links to its start time in the YouTube or Vimeo video.
+- **Sign-in.** Attendees sign in with an email code or Discord, with an optional ticket check.
+- **Q&A and ratings.** Attendees ask moderated questions and rate talks.
+- **Volunteer scheduling.** It plans roles such as session chairs and timekeepers.
+
+To get started, see the [Conference Portal documentation](https://pioneershub.github.io/conference-portal/).
+
+Examples of Python conferences that use Conference Portal:
+
+- [PyCon DE](https://talks.pycon.de) (since 2025)
+- [PyData Berlin](https://videos.pydata-berlin.org) (since 2025)
