@@ -42,9 +42,11 @@ Ensure that your community is added to the Python Software Community User Groups
 
 - Create a welcoming environment. Greet people as they arrive. Have ushers to ensure attendees find the venue with ease, seating and refreshments. For smaller events, introduce newcomers to regulars.
 
+- Support neurodivergent attendees. Communication-preference badges (for example, colored stickers showing whether someone is open to conversation) help make interactions more comfortable. If you have a quiet space, tell people where it is and keep it quiet.
+
 - Manage the tech. Test microphones, projectors, and the internet before you need them. Have a backup plan if technical equipment fails (printed slides, speaking without visuals, etc.).
 
-- Keep things on schedule. Start on time (even if not everyone is there) to respect attendees' time. Use a timer for talks and stick to it.
+- Keep things on schedule. Start on time (even if not everyone is there) to respect attendees' time. Use a timer for talks and stick to it. Announce any changes to the schedule.
 
 - Foster interaction. Leave time for questions, discussion, and networking. 
 Take photos or notes. Document the event for later recap and promotion (with attendees' permission).
@@ -91,7 +93,7 @@ A website serves as your community's home base. It's where people can learn abou
 
 - Information page has helpful details about your community. 
     - FAQs to address common questions.
-    - Venue information  like address, parking, accessibility, public transit options, WiFi password if applicable.
+    - Venue information like address, parking, accessibility, public transit options, WiFi password if applicable.
     - Grants and funding opportunities, sponsorship requests, or how people can support the community.
     - Swag sales or distribution (stickers, t-shirts, etc.), include information about how to order or get it at events.
 
