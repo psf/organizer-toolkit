@@ -32,7 +32,7 @@ These are the initial steps to prepare before the first meeting:
 - Have a website (preferably with your community's domain name), so you can include the URL when promoting the group.
     - See [Websites](../current-organizers/index.md#websites) for what to put on it, and [Recommended tools and apps](../resources/index.md#recommended-tools-and-apps) for a theme that gives you a working site and an RSS feed from the start.
 - Apply to be on the [Python Software Foundation Meetup Pro Network](https://www.meetup.com/pro/python-software-foundation-meetups/). This is a good way for people to find your community.
-- Find other ways of communicating meetings or upcoming events (note: you are encouraged to use any of the below sites that works for your community): LinkedIn, Mastodon, Blusesky, X, Instagram, Facebook, RSS, Mailing Lists.
+- Find other ways of communicating meetings or upcoming events (note: you are encouraged to use any of the below sites that works for your community): LinkedIn, Mastodon, Bluesky, X, Instagram, Facebook, RSS, mailing lists.
 - Add your group to the Python Software Foundation [Local User Groups](https://wiki.python.org/moin/LocalUserGroups). Some people come here to find such groups.
 - Identify other user groups in your area and, with their permission, post an announcement of your meetings.
 - Hang some flyers at your local college; hold some meetings on a campus and get listed as a campus organization.
