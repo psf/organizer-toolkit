@@ -28,5 +28,11 @@ Before making a contribution:
 
 We encourage discussion and collaboration so that contributions remain consistent with the goals of the toolkit.
 
+## Style
+
+Follow the [CPython documentation style guide](https://devguide.python.org/documentation/style-guide/) unless there is a reason to use a different style.
+
+Style differences should not block a contribution. Treat them as notes so contributors can learn, and keep the guidance friendly.
+
 ## AI contributions
 You can use AI to help work with wording and ideas, but please do not use AI to generate large blocks of content. Communities are made up of the people within them, and we want this guide to reflect the many unique people who worked together to build this resource. 
