@@ -48,8 +48,9 @@ Ensure that your community is added to the Python Software Community User Groups
 
 - Keep things on schedule. Start on time (even if not everyone is there) to respect attendees' time. Use a timer for talks and stick to it. Announce any changes to the schedule.
 
-- Foster interaction. Leave time for questions, discussion, and networking. 
-Take photos or notes. Document the event for later recap and promotion (with attendees' permission).
+- Foster interaction. Leave time for questions, discussion, and networking.
+
+- Take photos or notes. Document the event for later recap and promotion (with attendees' permission).
 
 
 ### Post event
@@ -68,7 +69,7 @@ Take photos or notes. Document the event for later recap and promotion (with att
 
 ## Websites
 
-A website serves as your community's home base. It's where people can learn about the community and its mission, find information about upcoming events, get contact information for organizers, review your Code of Conduct 
+A website serves as your community's home base. It's where people can learn about the community and its mission, find information about upcoming events, get contact information for organizers, review your Code of Conduct, and more.
 
 
 ### Getting started with a website
@@ -76,7 +77,7 @@ A website serves as your community's home base. It's where people can learn abou
 - Choose a platform. You can start with community platforms like GitHub Pages or Notion, free and simple for smaller communities.
     - GitHub Pages hosts static sites. You can build one with a static site generator such as Hugo, Astro, or Pelican, and a ready-made theme saves you from starting with a blank page.
 
-- Register a domain. A custom domain (e.g., pythonghana.org) looks more professional than a subdomain and is easier to remember. Domain registrars like Namecheap, GoDaddy, or Google Domains offer some affordable options.
+- Register a domain. A custom domain (e.g., pythonghana.org) looks more professional than a subdomain and is easier to remember. Domain registrars like Namecheap or GoDaddy offer some affordable options.
 
 - Keep it simple. You don't need a fancy website. A clean, easy-to-navigate site is better than a complicated one. Focus on providing useful information.
 
@@ -129,8 +130,6 @@ It is also good practice to keep personal and community communications separate.
 ## Account & password management
 
 Please sign up for all accounts related to your Python software community with your designated email address. This is so that handover to a future organizer is a lot smoother, and account recovery is easier. We highly suggest you use a unique password for each account you use. An example is [LastPass](https://lastpass.com/), a password manager (so you don't have to remember every unique password) that allows you to create unique and difficult-to-guess passwords, as well as save them for you.
-
-[LastPass](https://lastpass.com/) also allows you to [share](https://helpdesk.lastpass.com/sharing/) passwords with folks; so you can set up your local Python community Facebook account, then store that password in [LastPass](https://lastpass.com/), and allow your co-organizers to log in with that stored password by sharing it.
 
 ## Social media
 
